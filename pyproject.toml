@@ -1,0 +1,30 @@
+[project]
+name = "exam-python"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "click>=8.3.3",
+    "cmd2>=3.5.1",
+    "cyclopts>=4.11.2",
+    "dotenv>=0.9.9",
+    "mysql-connector-python>=9.6.0",
+    "pyright>=1.1.409",
+    "tabulate>=0.10.0",
+    "termgraph>=0.7.6",
+]
+
+
+[project.scripts]
+jdr = "src.jdr.main:cli"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
